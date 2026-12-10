@@ -141,6 +141,7 @@
 * [score-sde-reproduction](https://github.com/iphysresearch/score-sde-reproduction) **2⭐, 0** forks (Score-SDE reproduction with modern JAX/Flax. This repo adds...)
 * [wanmen-pytorch-course-materials](https://github.com/iphysresearch/wanmen-pytorch-course-materials) **2⭐, 0** forks (PyTorch Deep Learning course materials (slides & notebooks),...)
 * [Hintz2026-formalization](https://github.com/iphysresearch/Hintz2026-formalization) **1⭐, 0** forks (Lean 4 proof of the local equivalence between Kerr–Newman pe...)
+* [lisa-ddpc-CD1L](https://github.com/iphysresearch/lisa-ddpc-CD1L) **1⭐, 0** forks (Complete analysis toolkit for LISA L1 gravitational wave dat...)
 * [tdcii-gb-reproduction](https://github.com/iphysresearch/tdcii-gb-reproduction) **1⭐, 0** forks (Notebooks and a reproducible pipeline for Galactic-binary fr...)
 * [TheGuardian_Scrapy](https://github.com/iphysresearch/TheGuardian_Scrapy) **1⭐, 0** forks (Scrapy 框架爬取英文新闻站点： https://www.theguardian.com)
 * [hewang-group](https://github.com/iphysresearch/hewang-group) **0⭐, 0** forks
