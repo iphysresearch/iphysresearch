@@ -120,8 +120,8 @@
 ### ⚡ Projects
 
 <!-- PROJECTS START -->
-* [DataSciComp](https://github.com/iphysresearch/DataSciComp) **1671⭐, 295** forks (A collection of popular Data Science Challenges/Competitions...) _(archived)_
-* [TOP250movie_douban](https://github.com/iphysresearch/TOP250movie_douban) **1034⭐, 199** forks (TOP250豆瓣电影短评：Scrapy 爬虫+数据清理/分析+构建中文文本情感分析模型)
+* [DataSciComp](https://github.com/iphysresearch/DataSciComp) **1670⭐, 295** forks (A collection of popular Data Science Challenges/Competitions...) _(archived)_
+* [TOP250movie_douban](https://github.com/iphysresearch/TOP250movie_douban) **1035⭐, 199** forks (TOP250豆瓣电影短评：Scrapy 爬虫+数据清理/分析+构建中文文本情感分析模型)
 * [GWData-Bootcamp](https://github.com/iphysresearch/GWData-Bootcamp) **144⭐, 171** forks (Gravitational Wave Data Exploration: A Practical Training in...)
 * [CQT_toolbox_python](https://github.com/iphysresearch/CQT_toolbox_python) **39⭐, 5** forks (Constant-Q Transform Toolbox for Python/MATLAB)
 * [S_Dbw_validity_index](https://github.com/iphysresearch/S_Dbw_validity_index) **20⭐, 8** forks (S_Dbw validity index)
@@ -142,6 +142,7 @@
 * [wanmen-pytorch-course-materials](https://github.com/iphysresearch/wanmen-pytorch-course-materials) **2⭐, 0** forks (PyTorch Deep Learning course materials (slides & notebooks),...)
 * [Hintz2026-formalization](https://github.com/iphysresearch/Hintz2026-formalization) **1⭐, 0** forks (Lean 4 proof of the local equivalence between Kerr–Newman pe...)
 * [lisa-ddpc-CD1L](https://github.com/iphysresearch/lisa-ddpc-CD1L) **1⭐, 0** forks (Complete analysis toolkit for LISA L1 gravitational wave dat...)
+* [singularity-theorems-formalization](https://github.com/iphysresearch/singularity-theorems-formalization) **1⭐, 0** forks (Lean 4 formalizations of singularity theorems: smooth Lorent...)
 * [tdcii-gb-reproduction](https://github.com/iphysresearch/tdcii-gb-reproduction) **1⭐, 0** forks (Notebooks and a reproducible pipeline for Galactic-binary fr...)
 * [TheGuardian_Scrapy](https://github.com/iphysresearch/TheGuardian_Scrapy) **1⭐, 0** forks (Scrapy 框架爬取英文新闻站点： https://www.theguardian.com)
 * [hewang-group](https://github.com/iphysresearch/hewang-group) **0⭐, 0** forks
