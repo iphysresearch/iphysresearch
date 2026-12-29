@@ -95,9 +95,9 @@
 ### :zap: Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#3](https://github.com/iphysresearch/iphysresearch/pull/3) in [iphysresearch/iphysresearch](https://github.com/iphysresearch/iphysresearch)
-2. 💪 Opened PR [#3](https://github.com/iphysresearch/iphysresearch/pull/3) in [iphysresearch/iphysresearch](https://github.com/iphysresearch/iphysresearch)
-3. 🎉 Merged PR [#2](https://github.com/iphysresearch/iphysresearch/pull/2) in [iphysresearch/iphysresearch](https://github.com/iphysresearch/iphysresearch)
+1. ❌ Closed PR [#8](https://github.com/iphysresearch/iphysresearch.github.io/pull/8) in [iphysresearch/iphysresearch.github.io](https://github.com/iphysresearch/iphysresearch.github.io)
+2. 🗣 Commented on [#8](https://github.com/iphysresearch/iphysresearch.github.io/pull/8#issuecomment-8175668724) in [iphysresearch/iphysresearch.github.io](https://github.com/iphysresearch/iphysresearch.github.io)
+3. 🎉 Merged PR [#9](https://github.com/iphysresearch/iphysresearch.github.io/pull/9) in [iphysresearch/iphysresearch.github.io](https://github.com/iphysresearch/iphysresearch.github.io)
 <!--END_SECTION:activity-->
 
 ### ⚡ Latest blog posts
