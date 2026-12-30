@@ -140,6 +140,7 @@
 * [G-LNS](https://github.com/iphysresearch/G-LNS) **2⭐, 0** forks (Generative Large Neighborhood Search for LLM-Based Automatic...)
 * [score-sde-reproduction](https://github.com/iphysresearch/score-sde-reproduction) **2⭐, 0** forks (Score-SDE reproduction with modern JAX/Flax. This repo adds...)
 * [wanmen-pytorch-course-materials](https://github.com/iphysresearch/wanmen-pytorch-course-materials) **2⭐, 0** forks (PyTorch Deep Learning course materials (slides & notebooks),...)
+* [gwlab](https://github.com/iphysresearch/gwlab) **1⭐, 0** forks (GWLab | Gravitational-wave observatory and numerical relativ...)
 * [Hintz2026-formalization](https://github.com/iphysresearch/Hintz2026-formalization) **1⭐, 0** forks (Lean 4 proof of the local equivalence between Kerr–Newman pe...)
 * [lisa-ddpc-CD1L](https://github.com/iphysresearch/lisa-ddpc-CD1L) **1⭐, 0** forks (Complete analysis toolkit for LISA L1 gravitational wave dat...)
 * [singularity-theorems-formalization](https://github.com/iphysresearch/singularity-theorems-formalization) **1⭐, 0** forks (Lean 4 formalizations of singularity theorems: smooth Lorent...)
