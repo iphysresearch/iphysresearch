@@ -95,9 +95,9 @@
 ### :zap: Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🚀 Published release [GWLab v3.5 · Blind binary search, joint localization and GWTC-3](https://github.com/iphysresearch/gwlab/releases/tag/v3.5) in [iphysresearch/gwlab](https://github.com/iphysresearch/gwlab)
-2. 🚀 Published release [GWLab v3.4 · Galactic binaries and GWTC-3](https://github.com/iphysresearch/gwlab/releases/tag/v3.4) in [iphysresearch/gwlab](https://github.com/iphysresearch/gwlab)
-3. ❌ Closed PR [#8](https://github.com/iphysresearch/iphysresearch.github.io/pull/8) in [iphysresearch/iphysresearch.github.io](https://github.com/iphysresearch/iphysresearch.github.io)
+1. 🚀 Published release [GWLab v4.1 · Evolving binaries, all-sky localization and coherent reconstruction](https://github.com/iphysresearch/gwlab/releases/tag/v4.1) in [iphysresearch/gwlab](https://github.com/iphysresearch/gwlab)
+2. 🚀 Published release [GWLab v4.0 · Three constellations on one timeline and multi-detector strain](https://github.com/iphysresearch/gwlab/releases/tag/v4.0) in [iphysresearch/gwlab](https://github.com/iphysresearch/gwlab)
+3. 🚀 Published release [GWLab v3.9 · Continuous Global Fit, LISA–Taiji observations and evolving black hole populations](https://github.com/iphysresearch/gwlab/releases/tag/v3.9) in [iphysresearch/gwlab](https://github.com/iphysresearch/gwlab)
 <!--END_SECTION:activity-->
 
 ### ⚡ Latest blog posts
